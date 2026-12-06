@@ -6,24 +6,29 @@
 
 **The World in One Day — Sunday, 6 December 2026.** One flat front page that
 sums up that day's world news in a single 1024×1024 picture. The lead story
-is the Hormuz energy war: Iran says five oil tankers burned in the strait,
-UKMTO reports ships hit off Fujairah, the Saudi-led coalition strikes Houthi
-launchers as the Houthis threaten Riyadh, Brent closes Friday down 2.4% at
-$90.73, and in Doha the UN chief floats reopening Hormuz in exchange for
-inspected civilian enrichment. Around it sit eight more stories: the first
-U.S. military execution since 1961 at Fort Hood, the end of the Reko Diq mine
-attack in Pakistan, MI6's 600,000+ Russian-death toll for Ukraine, OpenAI
-and Anthropic reporting AI-found flaws in internet cryptography, an RSF
-drone strike in Sudan's Blue Nile, stones thrown at Machado's convoy on the
-way to Venezuela's Coromoto pilgrimage, Georgia's third straight SEC title,
-and world records falling at the Beijing swimming championships — plus a
-ticker carrying the deadlocked UN succession race, Hadjar's first F1 pole
-and Sydney's one-wicket WBBL final win. Every claim on the image is
-attributed where it is a claim, and each one is checked against the sources
-listed in `SOURCES.md`. The picture is drawn as original flat vector artwork
-(a stylised strait map and eight pictograms) so it stays legible at about
-300 pixels across: the date, the lead headline and every story headline
-still read at thumbnail size.
+is the Hormuz energy war: Iran said Saturday five oil tankers burned in the
+strait, UKMTO reports ships hit off Fujairah, the Saudi-led coalition says
+it downed Houthi drones aimed at Riyadh on Sunday, the U.S. probes an F-16
+loss as possible friendly fire, and Brent closed Friday at $90.73. Around
+it sit eight more stories: the first U.S. military execution since 1961 at
+Fort Hood, the end of the Reko Diq mine attack in Pakistan, a drone strike
+on a crowd by Zaporizhzhia's wartime Christmas tree as Kyiv was raided again
+on St Nicholas Day, OpenAI and Anthropic reporting AI-found flaws in
+internet cryptography as Bitcoin fell to its lowest since January 2024, an
+RSF drone strike in Sudan's Blue Nile, stones thrown at Machado's convoy on
+the way to Venezuela's Coromoto pilgrimage, Indiana's back-to-back Big Ten
+titles as the college football playoff field was set, and Max Verstappen's
+penultimate-lap win in the Abu Dhabi Formula 1 finale — plus a ticker
+carrying Israel's strike on Hamas's military chief in Gaza, Kate Douglass's
+22.57 world record and Tang Qianting's Asian-record gold at the Beijing
+swimming championships, flash floods in the Azores and a third box-office
+weekend for "The Hunger Games: Sunrise on the Reaping". Every claim on the
+image is attributed where it is a claim, Saturday events are labelled as
+such, and each one is checked against the sources listed in `SOURCES.md`.
+The picture is drawn as original flat vector artwork (a stylised strait map
+and eight pictograms) so it stays legible at about 300 pixels across: the
+date, the lead headline and every story headline still read at thumbnail
+size.
 
 ## Run it
 

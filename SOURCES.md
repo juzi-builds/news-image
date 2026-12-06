@@ -41,6 +41,19 @@ Earth. Times below are given as the outlets reported them.
   unverified mine-strike claims; Friday's U.S. close fell on 6 December in
   East Asia and the Pacific.
   - https://www.indexbox.io/blog/irans-revolutionary-guards-claim-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/
+- On Sunday the Saudi-led coalition said its air defences intercepted and
+  destroyed Houthi drones launched toward the Riyadh region and the southern
+  region, coalition spokesman Turki al-Maliki said; no casualties were
+  reported from the interceptions.
+  - https://24x7livenewz.com/uae-english/arab-news-coalition-air-defenses-destroy-houthi-drones-targeting-riyadh/8404893/
+  - http://inthelooplive.com/story/2v9h58zz/
+- The U.S. military is investigating the loss of an F-16 near the strait on
+  Friday as a possible friendly-fire incident, U.S. officials said Saturday;
+  Iran claimed another U.S. F-16 fired the missile, and CENTCOM denied
+  Iran's claim to have captured the Saronic Corsair drone boat that rescued
+  the pilot. Air Force chief Gen. Kenneth Wilsbach said Saturday it was
+  premature to confirm the cause.
+  - https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued?cid=external-feeds_iluminar_meta
 
 ## First since 1961 — Fort Hood execution
 
@@ -137,8 +150,30 @@ Earth. Times below are given as the outlets reported them.
   - https://www.threads.com/@channelnewsasia/post/DglClGNGc-_
   - https://www.facebook.com/reel/1155006117251236/
 
-## Georgia three-peats — U.S. college football
+## Ukraine — drone at the tree, St Nicholas raids, MI6 toll
 
+- On Saturday a Russian Molniya drone struck a crowd gathered by the
+  Christmas tree at Artists' Square in Zaporizhzhia — the first tree erected
+  there since the 2022 invasion — wounding five people, including a
+  two-year-old girl and her infant brother; President Zelenskyy called it a
+  deliberate strike on civilians. Overnight Saturday–Sunday, Russian missile
+  and drone raids hit Kyiv (two killed, 17 wounded) and Zaporizhzhia (at
+  least 23 injured, including four children) on St Nicholas Day; Ukraine's
+  air force said 127 drones were launched and 117 shot down or suppressed.
+  - https://www.europesays.com/3424830/
+  - https://www.livefromeurope.eu/tag/7702d21b-f650-47b3-ab91-f366b4bd0ffa
+- MI6 chief Blaise Metreweli told the Doha Forum on Saturday that more than
+  600,000 Russian troops have been killed since February 2022, with total
+  casualties above 1.6 million, describing the war as grinding attrition.
+
+## Playoff field set — U.S. college football
+
+- Indiana beat UCLA 31–21 on Saturday night in Indianapolis to win the final
+  Big Ten championship game, back-to-back conference titles and a College
+  Football Playoff berth; UCLA was eliminated. Josh Hoover threw two
+  touchdown passes, including a 43-yarder to Tyler Morris with 3:04 left.
+  - https://uclabruins.com/news/2026/12/05/ucla-falls-to-indiana-in-big-ten-championship-game-31-21
+  - https://www.usatoday.com/story/sports/ncaaf/bigten/2026/12/05/indiana-ucla-football-big-10-championship-game-live-updates-score--live/93097358007/
 - No. 1 Georgia beat No. 5 Texas 34–17 in Atlanta on Saturday 5 December
   (6 December in Asia) to win the Southeastern Conference championship game
   for the third straight year — the 35th and final SEC title game, as the
@@ -149,20 +184,70 @@ Earth. Times below are given as the outlets reported them.
   - https://www.nbcsports.com/college-football/news/no-1-georgia-beats-no-5-texas-34-17-to-close-out-sec-title-game-era-with-3rd-straight-championship
   - https://www.usatoday.com/story/sports/ncaaf/2026/12/05/college-football-winners-losers-championship-games/93108510007/
 
+## Verstappen wins finale — Formula 1, Abu Dhabi
+
+- Max Verstappen won Sunday's season-ending Abu Dhabi Grand Prix, passing
+  Oscar Piastri on the penultimate lap (lap 57 of 58) to win by 1.672
+  seconds; world champion Kimi Antonelli finished third and had already
+  secured the drivers' title. The image prints no points totals: pre-race
+  and provisional post-race standings differed, and Lando Norris's fourth
+  place was under stewards' investigation, so the constructors' third place
+  is not stated as settled.
+  - https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/
+  - https://bleacherreport.com/articles/25541962-abu-dhabi-f1-grand-prix-2026-results-winner-standings-highlights-reaction
+  - https://www.si.com/onsi/f1/news/f1-standings-and-results-after-the-2026-abu-dhabi-grand-prix-and-season-finale
+
 ## Records in Beijing — World Aquatics Championships (25m)
 
 - On Saturday evening in Beijing (6 December in the Pacific), France's Léon
   Marchand broke the men's 400m individual medley short-course world record
-  by 2.10 seconds, touching in 3:52.23 at the Water Cube. The same day, the
-  United States' Kate Douglass broke the women's 50m freestyle world record
-  twice (22.69 in the heats) and swam on a mixed 4×100m medley relay that
-  took more than five seconds off the world record. The championships,
-  running 1–6 December, close on Sunday with the 50m freestyle finals.
+  by 2.10 seconds, touching in 3:52.23 at the Water Cube. On Sunday's final
+  night, the United States' Kate Douglass won the women's 50m freestyle in
+  22.57, a world record; China's Tang Qianting won the women's 50m
+  breaststroke in an Asian-record 28.59, her second gold of the meet. The
+  championships ran 1–6 December at the Water Cube.
   - https://www.worldaquatics.com/news/4619262/beijing-2026-live-reporting-from-day-five-evening-session
   - https://thesportsencounter.com/2026/12/05/beijing-2026-swimming-day-5-marchand-short-douglass/
 
 ## Also on Sunday — ticker stories
 
+- **Gaza strike.** Israel said a pre-dawn Sunday airstrike on a Gaza City
+  apartment building killed Nafiz Sobaih, head of Hamas's armed wing (the
+  fifth commander to hold the post since October 2023); Hamas official
+  Bassem Naim confirmed his death. Shifa Hospital officials said six people
+  were killed and eight wounded; Reuters reported the six included two
+  children, and Gaza's health ministry put the wounded at 12 — the image
+  attributes the toll as reported.
+  - https://www.reflector.com/news/national/israeli-strike-kills-hamas-military-chief-in-gaza/article_dc3d735e-30c9-513e-9bb8-708e8f010319.html
+  - https://www.tbsnews.net/worldbiz/middle-east/israeli-military-kills-chief-hamas-armed-wing-gaza-strike-1624921
+- **Records in Beijing (final day).** Kate Douglass won the women's 50m
+  freestyle final on Sunday in 22.57, a world record and her third in the
+  event in two days (22.69 heats, 22.65 semifinals). China's Tang Qianting
+  won the women's 50m breaststroke final in 28.59, an Asian record — her
+  second gold of the meet (the 100m breaststroke title came earlier in the
+  championships, so it is not presented as a Sunday double). Five world
+  records fell on the final night, four by U.S. swimmers.
+  - https://www.worldaquatics.com/news/4619262/beijing-2026-live-reporting-from-day-five-evening-session
+  - https://swimswam.com/2026-short-course-world-championships-day5-finals-live-recap/
+- **Azores floods.** Flash floods on São Miguel island on Sunday injured at
+  least five people and displaced dozens, sweeping away cars and flooding
+  homes; the image uses the conservative toll supported across reports
+  (regional authorities later put the injured at 13 and about 90 people
+  homeless).
+  - https://oneturn.news/topic/disaster/
+- **Panem holds No. 1.** Lionsgate's "The Hunger Games: Sunrise on the
+  Reaping" led the North American box office for a third weekend with an
+  estimated $22 million, reaching about $268 million domestically and
+  pushing the franchise past $3.5 billion worldwide (trade estimates through
+  Sunday).
+  - https://www.thewrap.com/creative-content/movies/hunger-games-leads-slow-box-office-weekend-as-hexed-focker-in-law-take-steep-drops/
+  - https://showbiz.com/entertainment-winners-losers/
+- **Bitcoin lowest since Jan 2024 (AI card).** Bitcoin traded below $50,000
+  through Sunday (about $46,600 on Sunday afternoon UTC), after a Saturday
+  low near $40,833 — its lowest since January 2024 — amid the week's
+  post-quantum cryptography warnings; the image states the level, not a
+  single live price.
+  - https://finnhub.io/?q=%22BTC%22
 - **UN deadlock.** Outgoing UN Secretary-General António Guterres, speaking
   at the Doha Forum on Saturday after receiving its award for promoting
   diplomacy, dialogue and peace, blamed deep divisions among major powers
@@ -170,11 +255,11 @@ Earth. Times below are given as the outlets reported them.
   ends on 31 December. Eight candidates (five women, three men) remain in
   the running; Guterres called the Council "paralysed".
   - https://news.un.org/en/story/2026/12/1168937
-- **First pole.** Red Bull's Isack Hadjar took the first Formula 1 pole
-  position of his career in qualifying for the season-ending Abu Dhabi Grand
-  Prix on Saturday, lapping 1:23.956 to beat world champion Kimi Antonelli
-  (Mercedes) by 0.117s, with George Russell third and Max Verstappen fourth.
-  The 58-lap race runs on Sunday at 17:00 local time.
+- **First pole (Saturday qualifying).** Red Bull's Isack Hadjar took the first
+  Formula 1 pole position of his career in qualifying for the season-ending
+  Abu Dhabi Grand Prix on Saturday, lapping 1:23.956 to beat world champion
+  Kimi Antonelli (Mercedes) by 0.117s, with George Russell third and Max
+  Verstappen fourth; Hadjar finished Sunday's race eighth.
   - https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q
   - https://www.reuters.com/sports/formula1/hadjar-takes-his-first-f1-pole-last-race-season-2026-12-05/
 
