@@ -36,6 +36,11 @@ Earth. Times below are given as the outlets reported them.
   Araghchi attended the forum for talks with Qatari and Pakistani mediators.
   - https://www.byteseu.com/2570396/
   - https://finwire.io/news/world-news/iran-may-reopen-strait-of-hormuz-if-us-accepts-its-nuclear-rights-says-un-secretary-general
+- Brent crude futures closed on Friday 4 December at $90.73 a barrel, down
+  $2.21 (2.38%), with WTI down 2.34% to $82.39, even as the IRGC repeated its
+  unverified mine-strike claims; Friday's U.S. close fell on 6 December in
+  East Asia and the Pacific.
+  - https://www.indexbox.io/blog/irans-revolutionary-guards-claim-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/
 
 ## First since 1961 — Fort Hood execution
 
@@ -105,16 +110,73 @@ Earth. Times below are given as the outlets reported them.
   - https://www.skysports.com/cricket/news/13620171/womens-big-bash-league-final-sydney-sixers-win-third-title-in-dramatic-finish-vs-perth-scorchers
   - https://www.cricbuzz.com/cricket-news/141171/sixers-prevail-in-low-scoring-thriller-to-clinch-wbbl-title
 
-## Summer Christmas card — Charles and Camilla
+## Drones over Blue Nile — Sudan
 
-- King Charles III and Queen Camilla unveiled their 2026 Christmas card,
-  choosing Andrew Parsons's photograph of the couple waving from the
-  Buckingham Palace balcony during Trooping the Colour on 13 June. The card
-  carries the message "Wishing you a very Happy Christmas and New Year". They
-  are the first British royals to reveal a 2026 card.
-  - https://www.hellomagazine.com/royalty/939274/king-charles-queen-camilla-2026-christmas-card/
-  - https://people.com/king-charles-queen-camilla-unveil-2026-holiday-card-trooping-the-colour-12337678
-  - https://www.thesun.co.uk/royals/41281055/charles-camilla-christmas-card-image/
+- A Rapid Support Forces drone struck teachers' housing in Wad al-Mahi
+  locality, Blue Nile State, on Saturday 5 December (already 6 December in
+  East Asia), according to the Sudanese Human Rights Observatory and the
+  locality governor, reported by Anadolu and Sudan Tribune. No casualties
+  were reported in that strike. Sudan's war between the army and the RSF,
+  running since April 2023, has displaced about 14 million people — the
+  world's largest displacement crisis, per UN agencies.
+  - https://ukriotmap.live/war-room/sudan-civil-war
+  - https://www.instagram.com/p/Dgjrsq2TC_k/
+  - https://podiumnews.net/drone-strikes-kill-seven-displaced-civilians-blue-nile-un-guest-house-nyala/
+
+## Stones at the pilgrimage — Venezuela
+
+- Stones, bottles and sticks were thrown at opposition leader María Corina
+  Machado's convoy on Saturday 5 December as it travelled through Lara state
+  to the Virgin of Coromoto shrine in Guanare for the "pilgrimage of hope",
+  a Reuters witness and EFE footage showed; vehicles including journalists'
+  were damaged, nobody was hurt, and the convoy continued. Edmundo González,
+  who returned from exile in Spain on 3 December, joined the pilgrimage in
+  Guanare — his first public appearance since returning. Machado is a 2025
+  Nobel Peace Prize laureate.
+  - https://bbc.bm/convoy-of-venezuelan-opposition-leader-machado-targeted-with-stones-bottles
+  - https://www.threads.com/@channelnewsasia/post/DglClGNGc-_
+  - https://www.facebook.com/reel/1155006117251236/
+
+## Georgia three-peats — U.S. college football
+
+- No. 1 Georgia beat No. 5 Texas 34–17 in Atlanta on Saturday 5 December
+  (6 December in Asia) to win the Southeastern Conference championship game
+  for the third straight year — the 35th and final SEC title game, as the
+  College Football Playoff expands to 24 teams in 2027. Georgia (12–1)
+  cemented the playoff's No. 1 seed. In the ACC title game, No. 7 Wake
+  Forest beat No. 4 Miami 34–31, outscoring the Hurricanes 10–0 in the
+  fourth quarter, for the third ACC crown in program history.
+  - https://www.nbcsports.com/college-football/news/no-1-georgia-beats-no-5-texas-34-17-to-close-out-sec-title-game-era-with-3rd-straight-championship
+  - https://www.usatoday.com/story/sports/ncaaf/2026/12/05/college-football-winners-losers-championship-games/93108510007/
+
+## Records in Beijing — World Aquatics Championships (25m)
+
+- On Saturday evening in Beijing (6 December in the Pacific), France's Léon
+  Marchand broke the men's 400m individual medley short-course world record
+  by 2.10 seconds, touching in 3:52.23 at the Water Cube. The same day, the
+  United States' Kate Douglass broke the women's 50m freestyle world record
+  twice (22.69 in the heats) and swam on a mixed 4×100m medley relay that
+  took more than five seconds off the world record. The championships,
+  running 1–6 December, close on Sunday with the 50m freestyle finals.
+  - https://www.worldaquatics.com/news/4619262/beijing-2026-live-reporting-from-day-five-evening-session
+  - https://thesportsencounter.com/2026/12/05/beijing-2026-swimming-day-5-marchand-short-douglass/
+
+## Also on Sunday — ticker stories
+
+- **UN deadlock.** Outgoing UN Secretary-General António Guterres, speaking
+  at the Doha Forum on Saturday after receiving its award for promoting
+  diplomacy, dialogue and peace, blamed deep divisions among major powers
+  for the Security Council's failure to elect his successor before his term
+  ends on 31 December. Eight candidates (five women, three men) remain in
+  the running; Guterres called the Council "paralysed".
+  - https://news.un.org/en/story/2026/12/1168937
+- **First pole.** Red Bull's Isack Hadjar took the first Formula 1 pole
+  position of his career in qualifying for the season-ending Abu Dhabi Grand
+  Prix on Saturday, lapping 1:23.956 to beat world champion Kimi Antonelli
+  (Mercedes) by 0.117s, with George Russell third and Max Verstappen fourth.
+  The 58-lap race runs on Sunday at 17:00 local time.
+  - https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q
+  - https://www.reuters.com/sports/formula1/hadjar-takes-his-first-f1-pole-last-race-season-2026-12-05/
 
 ## Stories considered and left out of this edition
 
@@ -126,3 +188,25 @@ Earth. Times below are given as the outlets reported them.
 - Zaporizhzhia plant repair truce: the ninth IAEA-brokered local ceasefire
   took effect at 03:00 GMT on 5 December — reported again on 6 December, but
   the event itself belongs to the previous day's window.
+- Warren Buffett's death at 96: announced by Berkshire Hathaway on Tuesday
+  1 December — a major story, but of 1 December, not the 6th.
+  - https://www.reuters.com/legal/transactional/warren-buffett-investing-titan-who-appealed-masses-dies-96-2026-12-01/
+- Brazil's GDP contracting 0.4% in Q3, its first quarterly fall since 2021:
+  released by IBGE on Wednesday 2 December — outside the window.
+  - https://www.reuters.com/world/americas/brazil-economy-contracts-first-time-since-2021-high-rates-hit-demand-2026-12-02/
+- Jensen Huang's Senate Banking Committee hearing, at which he acknowledged
+  Nvidia chips had been smuggled to China: held Thursday 3 December —
+  outside the window.
+  - https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang
+- The Mercosur summit clash between Lula and Milei over trade flexibility:
+  the summit sat in Montevideo on 3–4 December — the event belongs to
+  4 December, even though analysis pieces ran on the 5th.
+  - https://www.diplomacy.edu/updates/mercosur-summit-montevideo/
+- Edmundo González's return from exile itself: he landed in Venezuela on
+  Thursday 3 December. What belongs to this day's window is the Saturday
+  5 December pilgrimage and the attack on Machado's convoy, which is how
+  the story is presented on the image.
+- Charles and Camilla's 2026 Christmas card (June Trooping the Colour
+  balcony photo): carried in the morning edition of this image, then
+  replaced in this edition by the day's later developments. Sources:
+  https://www.hellomagazine.com/royalty/939274/king-charles-queen-camilla-2026-christmas-card/
