@@ -36,11 +36,17 @@ Earth. Times below are given as the outlets reported them.
   Araghchi attended the forum for talks with Qatari and Pakistani mediators.
   - https://www.byteseu.com/2570396/
   - https://finwire.io/news/world-news/iran-may-reopen-strait-of-hormuz-if-us-accepts-its-nuclear-rights-says-un-secretary-general
-- Brent crude futures closed on Friday 4 December at $90.73 a barrel, down
-  $2.21 (2.38%), with WTI down 2.34% to $82.39, even as the IRGC repeated its
-  unverified mine-strike claims; Friday's U.S. close fell on 6 December in
-  East Asia and the Pacific.
-  - https://www.indexbox.io/blog/irans-revolutionary-guards-claim-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/
+- Brent crude futures settled on Friday 4 December at $91.63 a barrel
+  (ICE February Brent, down $1.31), with WTI settling at $83.15; an earlier
+  edition of this image misstated an intraday print of $90.73 as the close.
+  When futures reopened on Sunday night (23:00 London time), Brent traded
+  essentially flat near $91.50 in the first hours ($91.50 at 00:29 UTC,
+  about 0.1% below Friday's settlement), with WTI near $83.2 — tanker-attack
+  supply fears offset by supply-glut concerns, no opening spike.
+  - https://live.euronext.com/en/financial-news/oil-falls-after-us-employment-declines-crude-inventories-build
+  - https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/
+  - https://seekingalpha.com/news/4679810-oil-holds-steady-as-middle-east-attacks-offset-supply-glut-concerns
+  - https://bazaarwatch.in/brent-crude-price
 - On Sunday the Saudi-led coalition said its air defences intercepted and
   destroyed Houthi drones launched toward the Riyadh region and the southern
   region, coalition spokesman Turki al-Maliki said; no casualties were
@@ -123,18 +129,27 @@ Earth. Times below are given as the outlets reported them.
   - https://www.skysports.com/cricket/news/13620171/womens-big-bash-league-final-sydney-sixers-win-third-title-in-dramatic-finish-vs-perth-scorchers
   - https://www.cricbuzz.com/cricket-news/141171/sixers-prevail-in-low-scoring-thriller-to-clinch-wbbl-title
 
-## Drones over Blue Nile — Sudan
+## Sudan — considered for this edition
 
 - A Rapid Support Forces drone struck teachers' housing in Wad al-Mahi
   locality, Blue Nile State, on Saturday 5 December (already 6 December in
   East Asia), according to the Sudanese Human Rights Observatory and the
-  locality governor, reported by Anadolu and Sudan Tribune. No casualties
-  were reported in that strike. Sudan's war between the army and the RSF,
-  running since April 2023, has displaced about 14 million people — the
-  world's largest displacement crisis, per UN agencies.
+  locality governor, reported by Anadolu and Sudan Tribune; no casualties
+  were reported. On Sunday, Sudan's army said it had destroyed a cargo
+  plane carrying military supplies for the RSF at Nyala Airport before dawn
+  (the army's claim, with targeting footage released; aircraft type and
+  crew casualties were not independently verified), and a rights group
+  reported on Sunday that a drone strike on a civilian vehicle in West
+  Kordofan on the evening of 4 December had killed 23 people including
+  five children (the RSF-aligned administration claimed 30; AFP could not
+  independently verify the tolls). Sudan's war, running since April 2023,
+  has displaced about 14 million people. The card slot went to Sunday's
+  Gaza strike, whose central facts both sides confirmed; Sudan's Sunday
+  material rested on one-sided claims, so it is recorded here rather than
+  drawn as settled fact.
+  - https://clashreport.com/defense/articles/sudan-akinci-nyala-cargo-plane-z5l4tb1rdb
+  - https://www.robodaily.com/reports/261206200240.pbm9d2a5.html
   - https://ukriotmap.live/war-room/sudan-civil-war
-  - https://www.instagram.com/p/Dgjrsq2TC_k/
-  - https://podiumnews.net/drone-strikes-kill-seven-displaced-civilians-blue-nile-un-guest-house-nyala/
 
 ## Stones at the pilgrimage — Venezuela
 
@@ -183,88 +198,183 @@ Earth. Times below are given as the outlets reported them.
   fourth quarter, for the third ACC crown in program history.
   - https://www.nbcsports.com/college-football/news/no-1-georgia-beats-no-5-texas-34-17-to-close-out-sec-title-game-era-with-3rd-straight-championship
   - https://www.usatoday.com/story/sports/ncaaf/2026/12/05/college-football-winners-losers-championship-games/93108510007/
+- The 12-team College Football Playoff bracket was announced at noon
+  Eastern on Sunday 6 December (17:00 UTC). Seeds: 1 Georgia, 2 Utah,
+  3 Notre Dame, 4 Wake Forest (the four first-round byes), 5 Texas,
+  6 Tennessee, 7 Miami, 8 BYU, 9 Indiana, 10 Texas Tech, 11 Iowa,
+  12 Boise State. First round: Boise State at Texas, Iowa at Tennessee,
+  Texas Tech at Miami, Indiana at BYU. Big Ten champion Indiana was seeded
+  only ninth despite its title; USC and Alabama were the first teams out.
+  - https://collegefootballplayoff.com/news/2026/12/6/rankings
+  - https://www.reuters.com/sports/georgia-utah-notre-dame-wake-forest-top-final-12-team-cfp-field--flm-2026-12-06/
+  - https://www.nbcsports.com/college-football/news/college-football-playoff-12-team-bracket-byes-for-georgia-utah-notre-dame-wake-forest-indiana-on-road
 
 ## Verstappen wins finale — Formula 1, Abu Dhabi
 
 - Max Verstappen won Sunday's season-ending Abu Dhabi Grand Prix, passing
   Oscar Piastri on the penultimate lap (lap 57 of 58) to win by 1.672
   seconds; world champion Kimi Antonelli finished third and had already
-  secured the drivers' title. The image prints no points totals: pre-race
-  and provisional post-race standings differed, and Lando Norris's fourth
-  place was under stewards' investigation, so the constructors' third place
-  is not stated as settled.
+  secured the drivers' title. After the race the stewards gave Lando Norris
+  a five-second penalty for leaving the track and gaining a lasting
+  advantage while defending from George Russell, dropping Norris from
+  fourth to fifth and promoting Russell to fourth. The penalty settled the
+  constructors' third place: Red Bull 485 points, McLaren 484. Final
+  drivers' top three: Antonelli 442, Verstappen 341, Russell 294. McLaren
+  said it disagreed with the decision and would evaluate a review; no
+  review outcome had been reported, so none is stated.
   - https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/
   - https://bleacherreport.com/articles/25541962-abu-dhabi-f1-grand-prix-2026-results-winner-standings-highlights-reaction
-  - https://www.si.com/onsi/f1/news/f1-standings-and-results-after-the-2026-abu-dhabi-grand-prix-and-season-finale
+  - https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP
+  - https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/
 
 ## Records in Beijing — World Aquatics Championships (25m)
 
-- On Saturday evening in Beijing (6 December in the Pacific), France's Léon
-  Marchand broke the men's 400m individual medley short-course world record
-  by 2.10 seconds, touching in 3:52.23 at the Water Cube. On Sunday's final
-  night, the United States' Kate Douglass won the women's 50m freestyle in
-  22.57, a world record; China's Tang Qianting won the women's 50m
-  breaststroke in an Asian-record 28.59, her second gold of the meet. The
+- On Sunday's final night in Beijing, Kate Douglass (USA) won the women's
+  50m freestyle in 22.57, a world record — her third in the event in two
+  days — and later took her eighth gold of the championships in the medley
+  relay, matching the single-meet record. China's Tang Qianting won the
+  women's 50m breaststroke in an Asian-record 28.59, her second gold of the
+  meet (the 100m breaststroke title came earlier in the championships, so
+  it is not presented as a Sunday double). Five world records fell on the
+  final night, taking the meet total to 32 world records, a record for the
+  championships, as World Aquatics' official day-six report records. The
   championships ran 1–6 December at the Water Cube.
-  - https://www.worldaquatics.com/news/4619262/beijing-2026-live-reporting-from-day-five-evening-session
-  - https://thesportsencounter.com/2026/12/05/beijing-2026-swimming-day-5-marchand-short-douglass/
+  - https://www.worldaquatics.com/news/4619634/beijing-2026-live-reporting-from-day-six-evening-session
+  - https://swimswam.com/2026-short-course-world-championships-day6-finals-live-recap/
+  - https://www.nbcsports.com/olympics/news/kate-douglass-medals-world-championships-short-course-2026
+
+## Hamas chief killed — Gaza
+
+- Israel's military and Shin Bet said a pre-dawn Sunday airstrike on an
+  apartment in Gaza City's al-Sahaba neighbourhood killed Nafiz Sobaih, 52,
+  head of Hamas's armed wing in Gaza; Hamas official Bassem Naim confirmed
+  his death and said three other commanders were also killed. Six people
+  were killed in total, including two children identified by the
+  Palestinian Education Ministry as Elias Zughra, 6, and Bilal Abu Shaaban,
+  17 (Reuters, AP). Wounded figures conflicted during Sunday — Gaza's
+  health ministry put them at 12, Shifa Hospital officials earlier said
+  eight — so the image prints the confirmed death toll and leaves the
+  wounded count to this note. A funeral procession was held in Gaza City on
+  Sunday. The strike came during the US-brokered ceasefire agreed in
+  October 2025, with both sides accusing each other of violations.
+  - https://www.tbsnews.net/worldbiz/middle-east/israeli-military-kills-chief-hamas-armed-wing-gaza-strike-1624921
+  - https://www.tmj4.com/world/middle-east/israeli-strike-kills-hamas-military-chief-in-gaza
+  - https://www.khsu.org/2026-12-06/israeli-strike-kills-hamas-military-chief-in-gaza
 
 ## Also on Sunday — ticker stories
 
-- **Gaza strike.** Israel said a pre-dawn Sunday airstrike on a Gaza City
-  apartment building killed Nafiz Sobaih, head of Hamas's armed wing (the
-  fifth commander to hold the post since October 2023); Hamas official
-  Bassem Naim confirmed his death. Shifa Hospital officials said six people
-  were killed and eight wounded; Reuters reported the six included two
-  children, and Gaza's health ministry put the wounded at 12 — the image
-  attributes the toll as reported.
-  - https://www.reflector.com/news/national/israeli-strike-kills-hamas-military-chief-in-gaza/article_dc3d735e-30c9-513e-9bb8-708e8f010319.html
-  - https://www.tbsnews.net/worldbiz/middle-east/israeli-military-kills-chief-hamas-armed-wing-gaza-strike-1624921
-- **Records in Beijing (final day).** Kate Douglass won the women's 50m
-  freestyle final on Sunday in 22.57, a world record and her third in the
-  event in two days (22.69 heats, 22.65 semifinals). China's Tang Qianting
-  won the women's 50m breaststroke final in 28.59, an Asian record — her
-  second gold of the meet (the 100m breaststroke title came earlier in the
-  championships, so it is not presented as a Sunday double). Five world
-  records fell on the final night, four by U.S. swimmers.
-  - https://www.worldaquatics.com/news/4619262/beijing-2026-live-reporting-from-day-five-evening-session
-  - https://swimswam.com/2026-short-course-world-championships-day5-finals-live-recap/
-- **Azores floods.** Flash floods on São Miguel island on Sunday injured at
-  least five people and displaced dozens, sweeping away cars and flooding
-  homes; the image uses the conservative toll supported across reports
-  (regional authorities later put the injured at 13 and about 90 people
-  homeless).
-  - https://oneturn.news/topic/disaster/
-- **Panem holds No. 1.** Lionsgate's "The Hunger Games: Sunrise on the
-  Reaping" led the North American box office for a third weekend with an
-  estimated $22 million, reaching about $268 million domestically and
-  pushing the franchise past $3.5 billion worldwide (trade estimates through
-  Sunday).
-  - https://www.thewrap.com/creative-content/movies/hunger-games-leads-slow-box-office-weekend-as-hexed-focker-in-law-take-steep-drops/
-  - https://showbiz.com/entertainment-winners-losers/
-- **Bitcoin lowest since Jan 2024 (AI card).** Bitcoin traded below $50,000
-  through Sunday (about $46,600 on Sunday afternoon UTC), after a Saturday
-  low near $40,833 — its lowest since January 2024 — amid the week's
-  post-quantum cryptography warnings; the image states the level, not a
-  single live price.
-  - https://finnhub.io/?q=%22BTC%22
-- **UN deadlock.** Outgoing UN Secretary-General António Guterres, speaking
-  at the Doha Forum on Saturday after receiving its award for promoting
-  diplomacy, dialogue and peace, blamed deep divisions among major powers
-  for the Security Council's failure to elect his successor before his term
-  ends on 31 December. Eight candidates (five women, three men) remain in
-  the running; Guterres called the Council "paralysed".
-  - https://news.un.org/en/story/2026/12/1168937
-- **First pole (Saturday qualifying).** Red Bull's Isack Hadjar took the first
-  Formula 1 pole position of his career in qualifying for the season-ending
-  Abu Dhabi Grand Prix on Saturday, lapping 1:23.956 to beat world champion
-  Kimi Antonelli (Mercedes) by 0.117s, with George Russell third and Max
-  Verstappen fourth; Hadjar finished Sunday's race eighth.
-  - https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q
-  - https://www.reuters.com/sports/formula1/hadjar-takes-his-first-f1-pole-last-race-season-2026-12-05/
+- **NFL upsets.** In Sunday's late window, the New England Patriots beat the
+  Buffalo Bills 26–24, stopping Buffalo on fourth-and-goal from the
+  1-yard line in the final minutes for their second win of the season over
+  the 10–1 Bills; the Arizona Cardinals beat the Philadelphia Eagles 39–38
+  on a field goal with 1:12 left, ending a 12-game home losing streak.
+  Denver routed Miami 41–10 in the same window. Sunday Night Football
+  (Houston at Pittsburgh) had not kicked off when this edition was drawn,
+  so no score is stated for it.
+  - https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/06/josh-allen-ruled-short-bills-patriots-goal-line-stand/93122093007/
+  - https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-break-home-losing-streak-defeat-eagles-39-38
+  - https://www.footballdb.com/scores/
+- **Bondi remembers.** About 15,000 people gathered at Bondi Beach on Sunday
+  evening for "We Are One", a Hanukkah commemoration organised by Chabad
+  Bondi a year after the 14 December 2025 beach attack, timed to the
+  Jewish-calendar anniversary (the calendar anniversary falls on
+  14 December). Fifteen people were killed on the day of the attack; the
+  toll later rose to 16 when Eva Geller, 90, died of her injuries in
+  November 2026, which is the figure the image states.
+  - https://kelofm.com/2026/12/05/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians-pm-says/
+  - https://www.nsw.gov.au/nsw-government/bondi-beach-attack
+  - https://www.europesays.com/australia/162175/
+- **Transnet halt.** South Africa's state-owned Transnet Port Terminals
+  declared force majeure on Sunday after a cybersecurity incident —
+  malicious software detected on Friday — forced the isolation of its
+  Navis terminal system; five container terminals were affected, while
+  Durban Gateway Terminal, on a separate system, was not. Transnet said
+  preliminarily that no company data was compromised and gave no
+  restoration time; it has not confirmed ransomware, so the image says
+  cyber incident.
+  - https://www.businessday.co.za/news/2026-12-06-transnet-port-terminals-hit-by-cybersecurity-incident/
+  - https://www.moneyweb.co.za/news/south-africa/transnet-declares-force-majeure-at-five-ports-after-cyber-incident/
+- **Pope's appeal.** At the Sunday Angelus in St Peter's Square (11:00 UTC),
+  Pope Leo XIV said of the attacks on Ukrainian civilians: "There is no
+  motive that can justify any violence or aggression against the civilian
+  population. I renew my heartfelt appeal for an end to this conflict." He
+  also expressed solidarity with displaced people in Gaza, where flooding
+  was afflicting the civilian population, and called for an adequate and
+  urgent humanitarian response.
+  - https://www.catholicsun.org/2026/12/06/full-text-pope-leo-xivs-angelus-address-given-december-6-2026/
+  - https://krro.com/2026/12/06/pope-leo-condemns-attacks-on-ukrainian-civilians-urges-gaza-flood-relief/
+- **Bitcoin Sunday close (AI card).** Bitcoin ended Sunday near $46,700
+  (Yahoo Finance daily close $46,704, up 8.6% on the day; CoinGecko
+  $46,529 at 21:17 UTC), still down about 23% over seven days, after a
+  Saturday low near $40,833 — its lowest since January 2024 — amid the
+  week's post-quantum cryptography warnings. Crypto closes are
+  feed-dependent, so the image rounds the level.
+  - https://bitcoinprice.corgano.com/bitcoin-price-history/2026/december
+  - https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/
+  - https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/
 
 ## Stories considered and left out of this edition
 
+- Azores floods: flash floods on São Miguel island on Sunday injured at
+  least five people and displaced dozens (regional authorities later put
+  the injured at 13 and about 90 people homeless). Left out of this edition
+  for space; the ticker slots went to Sunday events with larger verified
+  tolls and scores.
+  - https://www.europesays.com/3424595/
+  - https://particle.news/story/torrential-rains-trigger-floods-and-mudflows-on-so-miguel-dozens-displaced
+- "The Hunger Games: Sunrise on the Reaping" led the North American box
+  office for a third weekend with Sunday estimates of $21.75 million,
+  reaching $267.8 million domestically and $502.3 million worldwide, with
+  the franchise past $3.5 billion (Rentrak/Boxoffice Pro Sunday estimates;
+  finals due Monday). Left out for space in favour of harder Sunday
+  results; estimates are not printed as finals.
+  - https://www.boxofficepro.com/weekend-box-office-hunger-games-takes-its-third-crown/
+  - https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-500-million-worldwide-on-slow-weekend-for-box-office/
+- SVNS Cape Town finals (Sunday): Argentina beat hosts South Africa 24–17
+  in the men's Cup Final, denying the Blitzboks a third straight Cape Town
+  title; New Zealand beat Australia 41–10 in the women's final for their
+  50th World Series title. Left out for space; three sports cards and the
+  NFL ticker already carry the day's sport.
+  - https://www.world.rugby/news/1050066/media-wrap-cape-town
+  - https://www.rugbypass.com/news/argentina-shock-blitzboks-to-lift-cape-town-svns-title/
+- Tokyo Grand Slam judo (Sunday): Japan won all seven gold medals on the
+  second day, including Shiho Tanaka's win over reigning world champion Ai
+  Tsunoda Roustant and Yuhei Oino's golden-score win over world No. 1
+  Zelim Tckaev. Left out for space.
+  - https://ijf.org/news/81-kg-yuhei-oino-seals-japan-s-golden-sweep-in-tokyo
+- Formula 2 (Sunday, Abu Dhabi): Alex Dunne became Ireland's first F2
+  champion after rival Nikola Tsolov crashed out on lap one; Dunne was
+  restored as race winner when Ugo Ugochukwu was disqualified, finishing
+  the season on 242 points to Tsolov's 220. Left out for space; the F1 card
+  carries the Abu Dhabi finale.
+  - https://www.formula1.com/en/latest/article/f2-dunne-crowned-2026-champion-as-ugochukwu-claims-maiden-f2-win.2iTJdVJ39NKfwgdOLUx32k
+  - https://racer.com/2026/12/06/ugochukwu-earns-maiden-f2-win-as-dunne-becomes-2026-champion
+- US Sunday tornadoes: an EF3 tornado struck Siloam Springs, Arkansas, at
+  06:26 UTC on Sunday, damaging more than 200 buildings and injuring 25–30
+  people, with no deaths reported; SPC preliminary reports listed 11
+  tornado reports across Arkansas, Mississippi and Alabama and none in
+  Kentucky, Indiana or Ohio. Left out for space.
+  - https://www.spc.noaa.gov/climo/reports/261206_rpts.html
+  - https://www.wvlt.tv/2026/12/06/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-across-south/
+- Nigeria Plateau toll: officials said on Sunday that the death toll from
+  village attacks in Barkin Ladi had risen to 80 (52 in Gindi Akwati, 28 in
+  Gashish), but the attacks themselves ran from Thursday 3 to Friday
+  4 December, before this day's window; other counts differed (Amnesty at
+  least 72, Red Cross 64) and no group claimed responsibility. Not drawn
+  as a 6 December attack.
+  - https://www.reuters.com/world/africa/death-toll-nigerias-plateau-attacks-rises-80-local-official-youth-group-say-2026-12-06/
+- Doha Forum ministerial talks (Sunday): Qatar's prime minister met
+  representatives of Iran, Saudi Arabia, Egypt, Türkiye and Pakistan, who
+  called for intensified diplomacy to de-escalate tensions; no plan,
+  timetable or agreement was announced, so the talks are recorded here and
+  not drawn as a deal.
+  - https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/06/prime-minister-and-minister-of-foreign-affairs-takes-part-in-ministerial-meeting-on-margins-of-doha-forum
+- Greece state-IT cyberattack: the GSIS secretary-general said on Sunday
+  morning that the attack on government systems was still under way, that
+  the perpetrators were unidentified, and that citizens should change
+  Taxisnet passwords; no data leak was officially confirmed. Left out for
+  space; no attribution is asserted.
+  - https://dig.watch/updates/greece-cyberattack-government-infrastructure
 - Fujian Jikeng tunnel fire (26 killed): the truck caught fire at about
   23:50 on Friday 4 December Beijing time and was reported on 5 December —
   outside this day's window, so it is not presented as 6 December news.
